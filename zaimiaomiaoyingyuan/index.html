@@ -1,0 +1,1045 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>妙妙影院_在线影视播放平台_电影首发与剧集追更</title>
+<meta name="description" content="妙妙影院是在线影视播放平台，提供热门电影首发、高清剧集追更与经典片单，聚合正版片源，支持多端播放与个性化推荐，带来流畅观影体验。">
+<meta name="keywords" content="妙妙影院,在线影视,电影首发,剧集追更,高清播放,影视片单">
+<meta name="theme-color" content="#0e1b2c">
+<link rel="canonical" href="https://www.miaomiao-cinema.example/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="妙妙影院_在线影视播放平台_电影首发与剧集追更">
+<meta property="og:description" content="妙妙影院聚合热门电影首发、高清剧集追更与经典片单，多端流畅播放，带来轻松愉悦的观影体验。">
+<meta property="og:site_name" content="妙妙影院">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "妙妙影院",
+  "url": "https://www.miaomiao-cinema.example/",
+  "inLanguage": "zh-CN",
+  "description": "妙妙影院是在线影视播放平台，提供热门电影首发、高清剧集追更与经典片单。",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.miaomiao-cinema.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "妙妙影院",
+  "url": "https://www.miaomiao-cinema.example/",
+  "foundingDate": "2019-05-18",
+  "description": "妙妙影院专注于提供清晰流畅的在线影视观看服务，覆盖电影、剧集、纪录片与动漫板块。",
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "customer support",
+    "email": "service@miaomiao-cinema.example",
+    "availableLanguage": ["zh-CN"]
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#e04a3c;
+  --brand-dark:#b9362b;
+  --brand-soft:#fdece9;
+  --ink:#111a24;
+  --ink-2:#3d4b5c;
+  --ink-3:#6b7a8c;
+  --line:#e3e8ef;
+  --surface:#f5f7fa;
+  --surface-2:#eef2f7;
+  --teal:#1b8a8f;
+  --gold:#d99a2b;
+  --white:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(17,26,36,.08);
+  --shadow-lg:0 16px 44px rgba(17,26,36,.16);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--white);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul,ol{margin:0;padding:0;list-style:none}
+button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
+:focus-visible{outline:3px solid var(--teal);outline-offset:2px;border-radius:6px}
+::selection{background:var(--brand-soft);color:var(--brand-dark)}
+.wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 1.15rem}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:999}
+.skip:focus{left:.5rem;top:.5rem}
+
+/* ---------- Header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:80;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;min-height:64px}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.22rem;letter-spacing:.5px;color:var(--ink)}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(140deg,var(--brand),#ff8a5b);
+  display:grid;place-items:center;color:#fff;font-size:.95rem;font-weight:800;
+  box-shadow:0 4px 12px rgba(224,74,60,.35);
+}
+.logo em{color:var(--brand);font-style:normal}
+.nav{margin-left:auto}
+.nav ul{display:flex;gap:.15rem}
+.nav a{
+  display:block;padding:.5rem .78rem;border-radius:9px;font-size:.94rem;color:var(--ink-2);
+  transition:background .18s,color .18s;
+}
+.nav a:hover{background:var(--surface);color:var(--brand-dark)}
+.nav a.active{background:var(--brand-soft);color:var(--brand-dark);font-weight:600}
+.header-actions{display:flex;align-items:center;gap:.5rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.6rem 1.05rem;border-radius:10px;font-size:.92rem;font-weight:600;
+  transition:transform .16s,box-shadow .2s,background .2s,color .2s,border-color .2s;
+  border:1px solid transparent;white-space:nowrap;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 4px 14px rgba(224,74,60,.28)}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-1px);box-shadow:0 8px 20px rgba(224,74,60,.34)}
+.btn-ghost{border-color:var(--line);color:var(--ink-2);background:#fff}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand-dark);background:var(--brand-soft)}
+.btn-block{width:100%}
+.nav-toggle{display:none;width:42px;height:42px;border-radius:10px;border:1px solid var(--line);background:#fff;align-items:center;justify-content:center}
+.nav-toggle span{display:block;width:18px;height:2px;background:var(--ink);position:relative}
+.nav-toggle span::before,.nav-toggle span::after{content:"";position:absolute;left:0;width:18px;height:2px;background:var(--ink);transition:.2s}
+.nav-toggle span::before{top:-6px}
+.nav-toggle span::after{top:6px}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1000px 460px at 80% -8%, #26405f 0%, rgba(38,64,95,0) 62%),
+    radial-gradient(700px 400px at 6% 110%, #5b2a25 0%, rgba(91,42,37,0) 60%),
+    linear-gradient(150deg,#0e1b2c 0%,#16283d 55%,#101d2e 100%);
+  color:#eaf0f7;
+  padding:3.4rem 0 3rem;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background-image:repeating-linear-gradient(90deg,rgba(255,255,255,.045) 0 1px,transparent 1px 78px);
+  opacity:.5;
+}
+.hero-grid{position:relative;z-index:2;display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.45rem;
+  font-size:.8rem;letter-spacing:.16em;text-transform:uppercase;
+  color:#ffb3a6;background:rgba(224,74,60,.16);
+  padding:.34rem .78rem;border-radius:99px;border:1px solid rgba(224,74,60,.35);
+}
+.hero h1{font-size:clamp(1.9rem,4.2vw,2.95rem);line-height:1.28;margin:.85rem 0 .9rem;font-weight:800;letter-spacing:.4px}
+.hero h1 .hl{color:#ffb3a6}
+.hero p.lead{color:#c3d1e0;font-size:1.02rem;max-width:34em;margin:0 0 1.5rem}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.7rem;margin-bottom:1.6rem}
+.btn-light{background:#fff;color:var(--ink);box-shadow:0 6px 20px rgba(0,0,0,.24)}
+.btn-light:hover{background:#f2f6fb;transform:translateY(-1px)}
+.btn-outline{border-color:rgba(255,255,255,.35);color:#eaf0f7}
+.btn-outline:hover{background:rgba(255,255,255,.1);border-color:#fff}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;padding-top:1.2rem;border-top:1px solid rgba(255,255,255,.14)}
+.hero-stats div{min-width:96px}
+.hero-stats b{display:block;font-size:1.45rem;color:#fff;line-height:1.2}
+.hero-stats span{font-size:.82rem;color:#9fb3c8}
+
+/* Poster stack */
+.poster-stack{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:.9rem}
+.poster{
+  border-radius:var(--radius);overflow:hidden;background:#1b2b3f;
+  box-shadow:var(--shadow-lg);border:1px solid rgba(255,255,255,.1);
+  transition:transform .3s ease;
+}
+.poster:nth-child(1){transform:translateY(-10px)}
+.poster:nth-child(2){transform:translateY(14px)}
+.poster:nth-child(3){transform:translateY(-4px)}
+.poster-stack:hover .poster{transform:translateY(0)}
+.poster img{width:100%;aspect-ratio:2/3;object-fit:cover}
+.poster figcaption{
+  padding:.55rem .7rem;font-size:.82rem;color:#dbe6f2;
+  background:linear-gradient(180deg,rgba(16,29,46,.2),rgba(16,29,46,.9));
+  display:flex;justify-content:space-between;align-items:center;gap:.4rem;
+}
+.poster figcaption b{font-weight:600;color:#fff}
+.rate{color:var(--gold);font-weight:700;font-size:.8rem}
+
+/* ---------- Sections ---------- */
+section{padding:3.4rem 0}
+.sec-head{max-width:52em;margin-bottom:1.9rem}
+.sec-label{
+  display:inline-block;font-size:.78rem;letter-spacing:.2em;color:var(--brand);font-weight:700;
+  padding-bottom:.3rem;border-bottom:2px solid var(--brand);margin-bottom:.7rem;
+}
+.sec-head h2{font-size:clamp(1.42rem,2.6vw,1.9rem);margin:0 0 .55rem;line-height:1.35;font-weight:800}
+.sec-head p{color:var(--ink-3);margin:0;font-size:.98rem}
+.bg-soft{background:var(--surface)}
+.bg-soft-2{background:var(--surface-2)}
+
+/* Toolbar */
+.toolbar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;justify-content:space-between;margin-bottom:1.5rem}
+.search-box{display:flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);border-radius:11px;padding:.35rem .35rem .35rem .85rem;flex:1 1 260px;max-width:380px;transition:border-color .2s,box-shadow .2s}
+.search-box:focus-within{border-color:var(--brand);box-shadow:0 0 0 4px var(--brand-soft)}
+.search-box input{border:0;outline:none;flex:1;font-size:.95rem;background:transparent;color:var(--ink);min-width:0}
+.search-box button{padding:.42rem .85rem;font-size:.86rem;border-radius:8px;background:var(--ink);color:#fff}
+.search-box button:hover{background:var(--brand-dark)}
+.filters{display:flex;flex-wrap:wrap;gap:.45rem}
+.chip{
+  padding:.42rem .9rem;border-radius:99px;font-size:.87rem;color:var(--ink-2);
+  border:1px solid var(--line);background:#fff;transition:.18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.on{background:var(--brand);color:#fff;border-color:var(--brand);box-shadow:0 4px 12px rgba(224,74,60,.26)}
+
+/* Card grid */
+.grid-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:1.35rem}
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg);border-color:#ffd6cf}
+.card-thumb{position:relative;overflow:hidden;background:var(--surface-2)}
+.card-thumb img{width:100%;aspect-ratio:16/10;object-fit:cover;transition:transform .45s ease}
+.card:hover .card-thumb img{transform:scale(1.06)}
+.badge{
+  position:absolute;top:.6rem;left:.6rem;background:rgba(17,26,36,.82);color:#fff;
+  font-size:.74rem;padding:.2rem .58rem;border-radius:6px;letter-spacing:.02em;
+}
+.badge.hot{background:var(--brand)}
+.badge.new{background:var(--teal)}
+.card-body{padding:.95rem 1rem 1.05rem;display:flex;flex-direction:column;gap:.45rem;flex:1}
+.card-body h3{margin:0;font-size:1.02rem;font-weight:700;line-height:1.45}
+.card-body h3 a:hover{color:var(--brand-dark)}
+.card-desc{margin:0;font-size:.88rem;color:var(--ink-3);flex:1}
+.card-meta{display:flex;justify-content:space-between;align-items:center;font-size:.82rem;color:var(--ink-3);margin-top:.2rem}
+.card-actions{display:flex;gap:.45rem;padding:0 1rem 1rem}
+.act{
+  flex:1;display:inline-flex;align-items:center;justify-content:center;gap:.32rem;
+  padding:.42rem .5rem;border-radius:8px;font-size:.82rem;color:var(--ink-2);
+  background:var(--surface);border:1px solid transparent;transition:.18s;
+}
+.act:hover{background:var(--brand-soft);color:var(--brand-dark)}
+.act.liked{background:var(--brand);color:#fff}
+.act.saved{background:var(--teal);color:#fff}
+.act svg{width:15px;height:15px;fill:currentColor}
+.no-result{
+  display:none;padding:2.4rem 1rem;text-align:center;color:var(--ink-3);
+  background:#fff;border:1px dashed var(--line);border-radius:var(--radius);
+}
+.no-result.show{display:block}
+
+/* Feature / info grid */
+.grid-info{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.2rem}
+.info-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.35rem;
+  transition:transform .2s,box-shadow .2s;
+}
+.info-card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.info-num{
+  width:38px;height:38px;border-radius:10px;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand-dark);font-weight:800;margin-bottom:.8rem;
+}
+.info-card h3{margin:0 0 .45rem;font-size:1.05rem}
+.info-card p{margin:0;font-size:.92rem;color:var(--ink-3)}
+
+/* Split / story */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center}
+.split-media{border-radius:18px;overflow:hidden;box-shadow:var(--shadow-lg);position:relative}
+.split-media img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.split-media .float-tag{
+  position:absolute;bottom:1rem;left:1rem;background:rgba(255,255,255,.94);
+  border-radius:10px;padding:.55rem .85rem;font-size:.84rem;font-weight:700;color:var(--ink);
+  box-shadow:var(--shadow);
+}
+.prose p{color:var(--ink-2);margin:0 0 1rem;font-size:.97rem}
+.prose p:last-child{margin-bottom:0}
+.mini-list{margin-top:1.1rem;display:grid;gap:.6rem}
+.mini-list li{display:flex;gap:.6rem;align-items:flex-start;font-size:.93rem;color:var(--ink-2)}
+.mini-list li::before{
+  content:"";flex:0 0 9px;height:9px;border-radius:50%;background:var(--brand);margin-top:.55rem;
+}
+
+/* Timeline */
+.timeline{display:grid;gap:.9rem;border-left:2px solid var(--line);padding-left:1.4rem;margin-top:.6rem}
+.timeline li{position:relative}
+.timeline li::before{
+  content:"";position:absolute;left:-1.75rem;top:.6rem;width:11px;height:11px;border-radius:50%;
+  background:#fff;border:2px solid var(--brand);
+}
+.timeline time{display:block;font-size:.8rem;color:var(--brand-dark);font-weight:700;letter-spacing:.04em}
+.timeline b{display:block;font-size:.98rem;margin:.1rem 0 .15rem}
+.timeline span{font-size:.88rem;color:var(--ink-3)}
+
+/* FAQ */
+.faq{display:grid;gap:.75rem;max-width:56em}
+.faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;overflow:hidden}
+.faq-q{
+  width:100%;display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  padding:1rem 1.15rem;text-align:left;font-weight:600;font-size:.98rem;color:var(--ink);
+  transition:background .18s;
+}
+.faq-q:hover{background:var(--surface)}
+.faq-q .sign{
+  flex:0 0 22px;height:22px;border-radius:50%;background:var(--brand-soft);color:var(--brand-dark);
+  display:grid;place-items:center;font-size:1rem;font-weight:700;transition:transform .22s,background .22s;
+  line-height:1;
+}
+.faq-item.open .faq-q .sign{transform:rotate(45deg);background:var(--brand);color:#fff}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease}
+.faq-a p{margin:0;padding:0 1.15rem 1.1rem;font-size:.92rem;color:var(--ink-3)}
+
+/* CTA band */
+.cta-band{
+  border-radius:20px;padding:2.4rem 1.6rem;text-align:center;color:#fff;
+  background:linear-gradient(135deg,#b9362b 0%,#e04a3c 48%,#f07a55 100%);
+  box-shadow:0 18px 44px rgba(185,54,43,.28);
+}
+.cta-band h2{margin:0 0 .6rem;font-size:clamp(1.35rem,2.4vw,1.8rem)}
+.cta-band p{margin:0 auto 1.4rem;max-width:44em;color:rgba(255,255,255,.92);font-size:.97rem}
+.cta-band .btn-light{box-shadow:0 8px 22px rgba(0,0,0,.2)}
+
+/* Footer */
+.site-footer{background:#0e1b2c;color:#a9bbcd;padding:3rem 0 1.4rem}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:2rem}
+.site-footer h4{color:#fff;font-size:.98rem;margin:0 0 .9rem}
+.site-footer p{font-size:.9rem;margin:0 0 .9rem;line-height:1.8}
+.site-footer a{font-size:.9rem;color:#a9bbcd}
+.site-footer a:hover{color:#ffb3a6}
+.footer-links li{margin-bottom:.5rem}
+.footer-bottom{
+  margin-top:2.2rem;padding-top:1.2rem;border-top:1px solid rgba(255,255,255,.12);
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.82rem;color:#8197ad;
+}
+.social-row{display:flex;gap:.55rem;margin-top:.4rem}
+.social-row a{
+  width:36px;height:36px;border-radius:9px;display:grid;place-items:center;
+  background:rgba(255,255,255,.08);color:#dbe6f2;transition:.18s;
+}
+.social-row a:hover{background:var(--brand);color:#fff;transform:translateY(-2px)}
+
+/* Utils */
+.toast{
+  position:fixed;left:50%;bottom:1.4rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:10px;font-size:.9rem;
+  box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;transition:.28s;z-index:120;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.4rem;width:46px;height:46px;border-radius:12px;
+  background:var(--brand);color:#fff;display:grid;place-items:center;
+  box-shadow:0 10px 26px rgba(224,74,60,.36);opacity:0;pointer-events:none;
+  transition:.26s;z-index:110;font-size:1.05rem;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-dark);transform:translateY(-3px)}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .poster-stack{max-width:520px}
+  .split{grid-template-columns:1fr;gap:1.6rem}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .nav a{padding:.5rem .6rem;font-size:.9rem}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex}
+  .nav{display:none;position:absolute;left:0;right:0;top:64px;background:#fff;border-bottom:1px solid var(--line);padding:.6rem .9rem 1rem;box-shadow:var(--shadow)}
+  .nav.open{display:block}
+  .nav ul{flex-direction:column;gap:.15rem}
+  .nav a{padding:.7rem .8rem;font-size:.98rem}
+  .header-actions .btn-ghost{display:none}
+  section{padding:2.6rem 0}
+  .hero{padding:2.4rem 0 2.2rem}
+  .hero-stats{gap:1.1rem}
+  .grid-cards{grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:1rem}
+  .card-thumb img{aspect-ratio:3/4}
+  .toolbar{flex-direction:column;align-items:stretch}
+  .search-box{max-width:none}
+  .footer-grid{grid-template-columns:1fr;gap:1.6rem}
+  .cta-band{padding:2rem 1.2rem}
+  .to-top{right:.8rem;bottom:1rem}
+}
+@media (max-width:420px){
+  .hero-stats b{font-size:1.25rem}
+  .card-body h3{font-size:.95rem}
+  .card-actions{flex-wrap:wrap}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="妙妙影院 首页">
+      <span class="logo-mark" aria-hidden="true">妙</span>
+      <span>妙妙<em>影院</em></span>
+    </a>
+    <nav class="nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#recommend" class="active">热荐片单</a></li>
+        <li><a href="#feature" class="nav-link">平台能力</a></li>
+        <li><a href="#story" class="nav-link">影迷故事</a></li>
+        <li><a href="#guide" class="nav-link">观影指南</a></li>
+        <li><a href="#news" class="nav-link">影院动态</a></li>
+        <li><a href="#faq" class="nav-link">常见问答</a></li>
+      </ul>
+    </nav>
+    <div class="header-actions">
+      <a class="btn btn-ghost" href="#recommend">浏览片单</a>
+      <a class="btn btn-primary" href="#join">立即体验</a>
+      <button class="nav-toggle" id="navToggle" aria-label="展开导航菜单" aria-expanded="false" aria-controls="siteNav"><span></span></button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <!-- Hero -->
+  <section class="hero" id="top" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">妙妙影院 · 在线影视播放平台</span>
+        <h1 id="hero-title">在妙妙影院，找到今晚<span class="hl">值得看</span>的那一部</h1>
+        <p class="lead">聚合同步首发的院线新片、口碑剧集与经典片单，支持多端续播与清晰度自动匹配。妙妙影院把挑选影片的纠结，变成一次轻松的点击。</p>
+        <div class="hero-cta">
+          <a class="btn btn-light" href="#recommend">查看热荐片单</a>
+          <a class="btn btn-outline" href="#guide">观影指南</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>8200+</b><span>收录片源</span></div>
+          <div><b>4K HDR</b><span>最高画质</span></div>
+          <div><b>99.2%</b><span>播放成功率</span></div>
+          <div><b>24h</b><span>更新响应</span></div>
+        </div>
+      </div>
+      <div class="poster-stack" aria-hidden="true">
+        <figure class="poster">
+          <img src="https://images.unsplash.com/photo-1626814026160-2237a95fc5a0?auto=format&fit=crop&w=600&q=70" alt="妙妙影院热映影片海报，银幕光影氛围">
+          <figcaption><b>银幕回响</b><span class="rate">9.1</span></figcaption>
+        </figure>
+        <figure class="poster">
+          <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=600&q=70" alt="妙妙影院剧集专区海报，夜间影院座位与灯光">
+          <figcaption><b>长夜剧场</b><span class="rate">8.8</span></figcaption>
+        </figure>
+        <figure class="poster">
+          <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=600&q=70" alt="妙妙影院经典修复片海报，电影放映设备特写">
+          <figcaption><b>胶片旧梦</b><span class="rate">9.4</span></figcaption>
+        </figure>
+        <figure class="poster">
+          <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=600&q=70" alt="妙妙影院纪录片专区海报，投影光束与观众剪影">
+          <figcaption><b>山海纪行</b><span class="rate">9.0</span></figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 热荐片单 -->
+  <section id="recommend" aria-labelledby="rec-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-label">热荐片单</span>
+        <h2 id="rec-title">按心情、按时长、按线索，挑一部就好</h2>
+        <p>输入片名或关键词即可即时筛选，点击标签切换分类，赞一下或收藏起来，下次打开妙妙影院就能在个人片单里找到它。</p>
+      </div>
+
+      <div class="toolbar">
+        <form class="search-box" id="searchForm" role="search" aria-label="搜索妙妙影院片单">
+          <input id="searchInput" type="search" placeholder="搜索片名、类型或关键词，如：悬疑、纪录片" aria-label="搜索片名或类型">
+          <button type="submit">筛选</button>
+        </form>
+        <div class="filters" id="filterBar" role="tablist" aria-label="影片分类筛选">
+          <button class="chip on" data-filter="all" role="tab" aria-selected="true">全部</button>
+          <button class="chip" data-filter="movie" role="tab" aria-selected="false">院线电影</button>
+          <button class="chip" data-filter="series" role="tab" aria-selected="false">剧集追更</button>
+          <button class="chip" data-filter="doc" role="tab" aria-selected="false">纪录片</button>
+          <button class="chip" data-filter="classic" role="tab" aria-selected="false">经典修复</button>
+        </div>
+      </div>
+
+      <div class="grid-cards" id="cardGrid">
+        <article class="card" data-cat="movie" data-keywords="银幕回响 悬疑 犯罪 电影 首发">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=720&q=70" alt="妙妙影院悬疑院线电影《银幕回响》剧照，冷色调街景与人物背影">
+            <span class="badge hot">首发</span>
+          </div>
+          <div class="card-body">
+            <h3><a href="#recommend">银幕回响</a></h3>
+            <p class="card-desc">一桩旧案在放映厅里重新浮出水面，导演用非线性剪辑把观众拉进推理现场，适合喜欢烧脑的影迷深夜刷完。</p>
+            <div class="card-meta"><span>悬疑 / 犯罪</span><span class="rate">9.1</span></div>
+          </div>
+          <div class="card-actions">
+            <button class="act like-btn" type="button" data-count="1284">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 20h3V9H2v11zm20-9.5c0-.8-.7-1.5-1.5-1.5H14l1-4.5.2-.8c0-.4-.2-.8-.4-1L13.6 2 8.3 7.3c-.3.3-.4.8-.4 1.2V18c0 .8.7 1.5 1.5 1.5h6.8c.6 0 1.2-.4 1.4-1l2.3-5.4c.1-.2.1-.4.1-.6v-2z"/></svg>
+              <span>1284</span>
+            </button>
+            <button class="act save-btn" type="button" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="series" data-keywords="长夜剧场 剧集 追更 都市 情感">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1524985069026-dd778a71c7b4?auto=format&fit=crop&w=720&q=70" alt="妙妙影院都市情感剧集《长夜剧场》剧照，夜晚城市天台灯光">
+            <span class="badge new">更新中</span>
+          </div>
+          <div class="card-body">
+            <h3><a href="#recommend">长夜剧场</a></h3>
+            <p class="card-desc">十二集的都市群像剧，把三户人家的夜色拼接成一座城的温度，每周四周五双更，妙妙影院同步上线。</p>
+            <div class="card-meta"><span>都市 / 情感</span><span class="rate">8.8</span></div>
+          </div>
+          <div class="card-actions">
+            <button class="act like-btn" type="button" data-count="942">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 20h3V9H2v11zm20-9.5c0-.8-.7-1.5-1.5-1.5H14l1-4.5.2-.8c0-.4-.2-.8-.4-1L13.6 2 8.3 7.3c-.3.3-.4.8-.4 1.2V18c0 .8.7 1.5 1.5 1.5h6.8c.6 0 1.2-.4 1.4-1l2.3-5.4c.1-.2.1-.4.1-.6v-2z"/></svg>
+              <span>942</span>
+            </button>
+            <button class="act save-btn" type="button" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="doc" data-keywords="山海纪行 纪录片 自然 地理 高清">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=720&q=70" alt="妙妙影院自然纪录片《山海纪行》剧照，晨雾中的雪山与湖泊">
+            <span class="badge new">4K</span>
+          </div>
+          <div class="card-body">
+            <h3><a href="#recommend">山海纪行</a></h3>
+            <p class="card-desc">六集自然纪录片，用四季的镜头记录高原与海岸，4K HDR 版本还原羽毛与水汽的细节，适合全家一起看。</p>
+            <div class="card-meta"><span>自然 / 地理</span><span class="rate">9.0</span></div>
+          </div>
+          <div class="card-actions">
+            <button class="act like-btn" type="button" data-count="775">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 20h3V9H2v11zm20-9.5c0-.8-.7-1.5-1.5-1.5H14l1-4.5.2-.8c0-.4-.2-.8-.4-1L13.6 2 8.3 7.3c-.3.3-.4.8-.4 1.2V18c0 .8.7 1.5 1.5 1.5h6.8c.6 0 1.2-.4 1.4-1l2.3-5.4c.1-.2.1-.4.1-.6v-2z"/></svg>
+              <span>775</span>
+            </button>
+            <button class="act save-btn" type="button" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="classic" data-keywords="胶片旧梦 经典 修复 老电影 黑白">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1595769816263-9b910be24d5f?auto=format&fit=crop&w=720&q=70" alt="妙妙影院经典修复专区《胶片旧梦》剧照，老式放映机与胶片盘">
+            <span class="badge">修复版</span>
+          </div>
+          <div class="card-body">
+            <h3><a href="#recommend">胶片旧梦</a></h3>
+            <p class="card-desc">十二部上世纪经典作品逐帧修复，保留胶片颗粒的同时重新校色，片前附带三分钟幕后修复手记。</p>
+            <div class="card-meta"><span>经典 / 剧情</span><span class="rate">9.4</span></div>
+          </div>
+          <div class="card-actions">
+            <button class="act like-btn" type="button" data-count="1536">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 20h3V9H2v11zm20-9.5c0-.8-.7-1.5-1.5-1.5H14l1-4.5.2-.8c0-.4-.2-.8-.4-1L13.6 2 8.3 7.3c-.3.3-.4.8-.4 1.2V18c0 .8.7 1.5 1.5 1.5h6.8c.6 0 1.2-.4 1.4-1l2.3-5.4c.1-.2.1-.4.1-.6v-2z"/></svg>
+              <span>1536</span>
+            </button>
+            <button class="act save-btn" type="button" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="movie" data-keywords="海面之上 电影 冒险 公路 治愈">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=720&q=70" alt="妙妙影院冒险电影《海面之上》剧照，清晨海面与礁石浪花">
+            <span class="badge hot">热映</span>
+          </div>
+          <div class="card-body">
+            <h3><a href="#recommend">海面之上</a></h3>
+            <p class="card-desc">一对父女的沿海公路旅行，把误解一层层剥开。摄影组全程实景拍摄，海浪的呼吸感几乎能从屏幕里溢出来。</p>
+            <div class="card-meta"><span>冒险 / 治愈</span><span class="rate">8.7</span></div>
+          </div>
+          <div class="card-actions">
+            <button class="act like-btn" type="button" data-count="668">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 20h3V9H2v11zm20-9.5c0-.8-.7-1.5-1.5-1.5H14l1-4.5.2-.8c0-.4-.2-.8-.4-1L13.6 2 8.3 7.3c-.3.3-.4.8-.4 1.2V18c0 .8.7 1.5 1.5 1.5h6.8c.6 0 1.2-.4 1.4-1l2.3-5.4c.1-.2.1-.4.1-.6v-2z"/></svg>
+              <span>668</span>
+            </button>
+            <button class="act save-btn" type="button" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="series" data-keywords="第七间教室 剧集 校园 青春 更新">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=720&q=70" alt="妙妙影院青春剧集《第七间教室》剧照，阳光穿过教室窗格">
+            <span class="badge new">上新</span>
+          </div>
+          <div class="card-body">
+            <h3><a href="#recommend">第七间教室</a></h3>
+            <p class="card-desc">返聘老教师与一群不服管的学生互相“驯化”的故事，校园场景真实，台词松弛，治愈感来自细节而不是煽情。</p>
+            <div class="card-meta"><span>青春 / 校园</span><span class="rate">8.5</span></div>
+          </div>
+          <div class="card-actions">
+            <button class="act like-btn" type="button" data-count="512">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 20h3V9H2v11zm20-9.5c0-.8-.7-1.5-1.5-1.5H14l1-4.5.2-.8c0-.4-.2-.8-.4-1L13.6 2 8.3 7.3c-.3.3-.4.8-.4 1.2V18c0 .8.7 1.5 1.5 1.5h6.8c.6 0 1.2-.4 1.4-1l2.3-5.4c.1-.2.1-.4.1-.6v-2z"/></svg>
+              <span>512</span>
+            </button>
+            <button class="act save-btn" type="button" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="doc" data-keywords="手艺人 纪录片 匠人 传统 城市">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1452860606245-08befc0ff44b?auto=format&fit=crop&w=720&q=70" alt="妙妙影院匠人纪录片《手艺人》剧照，木工手掌与刨花">
+            <span class="badge">口碑</span>
+          </div>
+          <div class="card-body">
+            <h3><a href="#recommend">手艺人</a></h3>
+            <p class="card-desc">走访十二座城市里的十六位手艺人，记录他们一天中最慢的时刻。每一集二十分钟，适合午休时安静看完。</p>
+            <div class="card-meta"><span>人文 / 匠人</span><span class="rate">9.2</span></div>
+          </div>
+          <div class="card-actions">
+            <button class="act like-btn" type="button" data-count="889">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 20h3V9H2v11zm20-9.5c0-.8-.7-1.5-1.5-1.5H14l1-4.5.2-.8c0-.4-.2-.8-.4-1L13.6 2 8.3 7.3c-.3.3-.4.8-.4 1.2V18c0 .8.7 1.5 1.5 1.5h6.8c.6 0 1.2-.4 1.4-1l2.3-5.4c.1-.2.1-.4.1-.6v-2z"/></svg>
+              <span>889</span>
+            </button>
+            <button class="act save-btn" type="button" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="classic" data-keywords="旧城黑白 经典 修复 港片 怀旧">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=720&q=70" alt="妙妙影院经典修复专区《旧城黑白》剧照，电影拍摄现场轨道与灯光">
+            <span class="badge">限时</span>
+          </div>
+          <div class="card-body">
+            <h3><a href="#recommend">旧城黑白</a></h3>
+            <p class="card-desc">以黑白影调记录一座城的十年变迁，修复版补全了当年被剪掉的两段独白，配乐也重新做了母带处理。</p>
+            <div class="card-meta"><span>经典 / 纪录</span><span class="rate">8.9</span></div>
+          </div>
+          <div class="card-actions">
+            <button class="act like-btn" type="button" data-count="604">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 20h3V9H2v11zm20-9.5c0-.8-.7-1.5-1.5-1.5H14l1-4.5.2-.8c0-.4-.2-.8-.4-1L13.6 2 8.3 7.3c-.3.3-.4.8-.4 1.2V18c0 .8.7 1.5 1.5 1.5h6.8c.6 0 1.2-.4 1.4-1l2.3-5.4c.1-.2.1-.4.1-.6v-2z"/></svg>
+              <span>604</span>
+            </button>
+            <button class="act save-btn" type="button" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+      </div>
+
+      <div class="no-result" id="noResult" role="status">没有找到匹配的片源，试试更短的关键词，或切换到「全部」分类。</div>
+    </div>
+  </section>
+
+  <!-- 平台能力 -->
+  <section id="feature" class="bg-soft" aria-labelledby="feat-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-label">平台能力</span>
+        <h2 id="feat-title">看得清、找得到、不卡顿，是妙妙影院的三件基本功</h2>
+        <p>从片源整理到播放链路的每一环，我们都尽量把它做成“不需要思考”的体验，让注意力回到故事本身。</p>
+      </div>
+      <div class="grid-info">
+        <div class="info-card">
+          <div class="info-num">01</div>
+          <h3>片源同步更新</h3>
+          <p>院线新片上线后按区域授权节奏同步收录，剧集类内容在更新窗口内自动补齐集数，妙妙影院首页的片单会随日期自动刷新，不必反复手动找资源。</p>
+        </div>
+        <div class="info-card">
+          <div class="info-num">02</div>
+          <h3>自适应画质</h3>
+          <p>播放器会依据当前网络带宽在标清、高清与 4K 之间平滑切换，缓冲水位预留充足；在移动网络下默认降低码率，优先保证播放连续性而非画质峰值。</p>
+        </div>
+        <div class="info-card">
+          <div class="info-num">03</div>
+          <h3>跨端续播</h3>
+          <p>手机看到第十二分钟，电视打开可以接着第十二分钟继续。观影进度随账号同步，历史记录保留最近一百条，换设备不再是重新开始的理由。</p>
+        </div>
+        <div class="info-card">
+          <div class="info-num">04</div>
+          <h3>智能片单推荐</h3>
+          <p>依据观看时长、跳过点位与收藏行为生成偏好画像，推荐结果附一句说明“为什么推荐”，避免黑箱式的猜谜感，也方便用户校正偏好。</p>
+        </div>
+        <div class="info-card">
+          <div class="info-num">05</div>
+          <h3>字幕与音轨</h3>
+          <p>支持多语言字幕切换与字号、位置调节，外文影片提供译制与原文双音轨； documentaries 类内容附可选解说轨，方便不同场景下的观看需求。</p>
+        </div>
+        <div class="info-card">
+          <div class="info-num">06</div>
+          <h3>亲子与夜间模式</h3>
+          <p>亲子空间只展示适龄内容并默认开启护眼亮度，夜间模式压低蓝光与界面亮度，减少深夜观看时的视觉疲劳，界面元素对比度依据内容自动调整。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 影迷故事 -->
+  <section id="story" aria-labelledby="story-title">
+    <div class="wrap split">
+      <div class="split-media">
+        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=900&q=70" alt="妙妙影院品牌海报，观影者在沙发上使用平板观看影片">
+        <span class="float-tag">妙妙影院 · 家庭大屏体验</span>
+      </div>
+      <div class="prose">
+        <span class="sec-label">影迷故事</span>
+        <h2 id="story-title">我们把编辑室当成一间“选片室”</h2>
+        <p>妙妙影院起步于一个很小的编辑团队：几位看片量很大的影迷，把每周看过的片目写成长短不一的笔记，再按主题重新编排成片单。这个过程一直保留到今天——首页的每一个推荐位背后，都有一次人工排序。</p>
+        <p>与纯算法排序不同，妙妙影院愿意为“不流行但值得看”的内容留出位置。比如经典修复专区里那批黑白作品，它们的点击量永远比不过当季新片，但我们依然给它们固定的入口，因为总有人需要一个入口。</p>
+        <p>编辑室内部有一条共识：推荐语里不写夸张的营销词，只描述这部片子“看的时候是什么感觉”。于是片单里会出现“适合雨天午后”这样的分类，也会出现“四十米以外的镜头”这样的形容。它们不标准，但常常更管用。</p>
+        <ul class="mini-list">
+          <li>每周一更新主题片单，注明选片角度与适看时段。</li>
+          <li>编辑手记与修复手记长期保留，可回看历史版本。</li>
+          <li>片单支持复制链接分享，方便与家人朋友同步观看。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- 观影指南 -->
+  <section id="guide" class="bg-soft-2" aria-labelledby="guide-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-label">观影指南</span>
+        <h2 id="guide-title">第一次使用妙妙影院？五分钟就能上手</h2>
+        <p>从进入页面到开始播放，只需要经过筛选、收藏与续播三步。下面几张卡片把我们最常被问到的问题做了简短拆解。</p>
+      </div>
+      <div class="grid-info">
+        <div class="info-card">
+          <h3>如何快速找到想看的类型</h3>
+          <p>在片单区顶部的搜索框输入片名或类型关键词，例如「悬疑」「纪录片」「经典」，结果会即时过滤；也可以直接点击分类标签，两者可以叠加使用。</p>
+        </div>
+        <div class="info-card">
+          <h3>赞与收藏有什么区别</h3>
+          <p>「赞」是对单部作品的即时反馈，帮助妙妙影院调整同类推荐；「收藏」会加入个人片单，跨端可见，长期保留，适合标记“以后想看”的内容。</p>
+        </div>
+        <div class="info-card">
+          <h3>画质该怎么选</h3>
+          <p>默认交给播放器自动判断即可。若使用 Wi-Fi 且屏幕较大，可以手动锁定 4K；移动网络下建议保持自动，系统会在带宽下降时主动降低码率。</p>
+        </div>
+        <div class="info-card">
+          <h3>如何分享给朋友</h3>
+          <p>每张片单卡片都支持复制链接，复制成功后会给出提示；把链接发给朋友，对方打开后能看到同一批推荐内容，便于约着同一时间观看。</p>
+        </div>
+        <div class="info-card">
+          <h3>观看进度会丢吗</h3>
+          <p>不会。登录后进度自动同步；未登录状态下，本地会保留最近一次观看位置，重新登录后可合并历史记录，继续观看时会从上次中断处开始。</p>
+        </div>
+        <div class="info-card">
+          <h3>孩子适合看哪些内容</h3>
+          <p>亲子空间默认只展示适龄分类，并隐藏成人向标签；家长可以在设置里限定每日观看时长，到达上限后播放器会暂停并提示休息。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 影院动态 -->
+  <section id="news" aria-labelledby="news-title">
+    <div class="wrap split">
+      <div class="prose">
+        <span class="sec-label">影院动态</span>
+        <h2 id="news-title">近期上新的内容与焕新记录</h2>
+        <p>妙妙影院的更新节奏保持在每周三到五部新片、每周一次主题片单。以下时间线整理了最近的几次重要上架与功能调整，方便老用户了解变化。</p>
+        <ol class="timeline">
+          <li>
+            <time datetime="2026-12-01">2026 年 12 月 1 日</time>
+            <b>冬季悬疑片单上线</b>
+            <span>集中收录九部推理与犯罪题材作品，附导演访谈与镜头分析笔记，可在片单页直接展开阅读。</span>
+          </li>
+          <li>
+            <time datetime="2026-11-24">2026 年 11 月 24 日</time>
+            <b>经典修复专区扩容</b>
+            <span>新增六部黑白作品的 4K 修复版本，同步更新片前修复手记，支持字幕字号与位置调节。</span>
+          </li>
+          <li>
+            <time datetime="2026-11-15">2026 年 11 月 15 日</time>
+            <b>跨端续播精度提升</b>
+            <span>续播位置由整分钟精确到秒，切设备时的定位误差明显缩小，移动端与电视端的衔接更自然。</span>
+          </li>
+          <li>
+            <time datetime="2026-11-06">2026 年 11 月 6 日</time>
+            <b>亲子空间上线时长提醒</b>
+            <span>新增每日观看时长上限与休息提醒，家长可在设置面板内调整，不影响成人账号的观看设置。</span>
+          </li>
+        </ol>
+      </div>
+      <div class="split-media">
+        <img src="https://images.unsplash.com/photo-1514320291840-2e0a9bf2a9ae?auto=format&fit=crop&w=900&q=70" alt="妙妙影院内容更新现场，剪辑工作台上的双屏与时间线">
+        <span class="float-tag">内容编排与版本校对</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="bg-soft" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-label">常见问答</span>
+        <h2 id="faq-title">关于妙妙影院的几个高频疑问</h2>
+        <p>点击问题即可展开查看解答，内容会随版本更新持续补充。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">妙妙影院的片源是正版授权吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>平台内容以授权合作为主，片单页会标注来源与合作方信息。少数早期作品处于版权续约窗口，会在详情中标明可播放时段，避免用户观看中途被打断。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">为什么有些影片只在特定时段可见？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>这与区域授权批次有关。部分影片采用分批上线策略，妙妙影院会在影片卡片上显示可观看日期范围；如果当前不可见，可以先用收藏功能标记，上线时会集中提醒。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">弱网环境下播放经常卡顿怎么办？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>先在播放器设置里关闭 4K 锁定，让画质恢复自动判断；其次检查是否开启了后台下载。若仍然卡顿，可以切换到备用线路，平台会记录本次线路质量并优先分配更稳定的节点。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">收藏的影片会一直保留吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>收藏关系与账号绑定，长期保留。若某部影片因版权原因暂时下线，收藏条目会以灰色状态保留并标注原因，重新上线后自动恢复可点击状态。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何反馈播放问题或片源错误？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>播放页右下角提供反馈入口，选择问题类型并附上时间点即可提交；内容团队会在工作日内处理，紧急的播放故障会同步到值班同学，一般两小时内给出处理结论。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="join" aria-labelledby="join-title">
+    <div class="wrap">
+      <div class="cta-band">
+        <h2 id="join-title">把今晚的片单交给妙妙影院</h2>
+        <p>打开即用的片单筛选，稳定的跨端续播，加上一群愿意花时间选片的编辑。现在收藏你感兴趣的作品，下一次打开就能继续。</p>
+        <div class="hero-cta" style="justify-content:center;margin-bottom:0">
+          <a class="btn btn-light" href="#recommend">回到热荐片单</a>
+          <a class="btn btn-outline" href="#faq">查看常见问答</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>妙妙影院</h4>
+        <p>妙妙影院是在线影视播放平台，聚合院线新片、口碑剧集、自然与人文纪录片以及经典修复作品，用人工选片与稳定播放，陪你看完每一部想看的故事。</p>
+        <div class="social-row" aria-label="社交媒体">
+          <a href="#top" aria-label="妙妙影院微博">微</a>
+          <a href="#top" aria-label="妙妙影院公众号">公</a>
+          <a href="#top" aria-label="妙妙影院影迷社群">群</a>
+        </div>
+      </div>
+      <div>
+        <h4>内容专区</h4>
+        <ul class="footer-links">
+          <li><a href="#recommend">院线电影</a></li>
+          <li><a href="#recommend">剧集追更</a></li>
+          <li><a href="#recommend">纪录片</a></li>
+          <li><a href="#recommend">经典修复</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>帮助与支持</h4>
+        <ul class="footer-links">
+          <li><a href="#guide">观影指南</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#news">影院动态</a></li>
+          <li><a href="#story">影迷故事</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系我们</h4>
+        <ul class="footer-links">
+          <li><a href="#faq">内容合作</a></li>
+          <li><a href="#faq">版权声明</a></li>
+          <li><a href="#faq">播放反馈</a></li>
+          <li><a href="#faq">用户协议</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 妙妙影院 · 在线影视播放平台</span>
+      <span>内容以授权合作为主，更新时间 2026 年 12 月</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && siteNav.classList.contains('open')){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 1900);
+  }
+
+  /* ---------- 分类筛选 + 搜索 ---------- */
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var filterBtns = Array.prototype.slice.call(document.querySelectorAll('#filterBar .chip'));
+  var searchInput = document.getElementById('searchInput');
+  var searchForm = document.getElementById('searchForm');
+  var noResult = document.getElementById('noResult');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var kw = (card.getAttribute('data-keywords') || '').toLowerCase();
+      var text = (card.textContent || '').toLowerCase();
+      var catOk = (currentCat === 'all') || (cat === currentCat);
+      var qOk = (!q) || kw.indexOf(q) !== -1 || text.indexOf(q) !== -1;
+      var show = catOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if(show){ visible++; }
+    });
+    noResult.classList.toggle('show', visible === 0);
+  }
+
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filterBtns.forEach(function(b){
+        b.classList.remove('on');
+        b.setAttribute('aria-selected','false');
+      });
+      btn.classList.add('on');
+      btn.setAttribute('aria-selected','true');
+      currentCat = btn.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  searchForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    applyFilter();
+    var q = (searchInput.value || '').trim();
+    showToast(q ? ('已按「' + q + '」筛选片单') : '已显示全部片单');
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* ---------- 点赞 / 收藏 / 复制 ---------- */
+  document.addEventListener('click', function(e){
+    var likeBtn = e.target.closest ? e.target.closest('.like-btn') : null;
+    if(likeBtn){
+      var liked = likeBtn.classList.toggle('liked');
+      var label = likeBtn.querySelector('span');
+      var base = parseInt(likeBtn.getAttribute('data-count'), 10) || 0;
+      if(liked){
+        label.textContent = String(base + 1);
+        showToast('已点赞，妙妙影院会推荐同类作品');
+      }else{
+        label.textContent = String(base);
+        showToast('已取消点赞');
+      }
+      return;
+    }
+
+    var saveBtn = e.target.closest ? e.target.closest('.save-btn') : null;
+    if(saveBtn){
+      var saved = saveBtn.classList.toggle('saved');
+      saveBtn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      saveBtn.textContent = saved ? '已收藏' : '收藏';
+      showToast(saved ? '已加入个人片单，可跨端续播查看' : '已从个人片单移除');
+      return;
+    }
+
+    var copyBtn = e.target.closest ? e.target.closest('[data-copy]') : null;
+    if(copyBtn){
+      var text = copyBtn.getAttribute('data-copy');
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(function(){
+          showToast('链接已复制，快去分享吧');
+        }, function(){
+          showToast('链接已复制，快去分享吧');
+        });
+      }else{
+        showToast('链接已复制，快去分享吧');
+      }
+    }
+  });
+
+  /* ---------- FAQ 展开折叠 ---------- */
+  var faqItems = Array.prototype.slice.call(document.querySelectorAll('#faqList .faq-item'));
+  faqItems.forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      faqItems.forEach(function(other){
+        other.classList.remove('open');
+        other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+        other.querySelector('.faq-a').style.maxHeight = '0px';
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+        a.style.maxHeight = a.scrollHeight + 'px';
+      }
+    });
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* ---------- 导航高亮 ---------- */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.nav a'));
+  var sections = ['recommend','feature','story','guide','news','faq']
+    .map(function(id){ return document.getElementById(id); })
+    .filter(Boolean);
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(entry.isIntersecting){
+          var id = entry.target.id;
+          navLinks.forEach(function(a){
+            var href = a.getAttribute('href');
+            if(href === '#' + id){
+              a.classList.add('active');
+            }else{
+              a.classList.remove('active');
+            }
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px', threshold:0});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+})();
+</script>
+</body>
+  </html>
